@@ -1,3 +1,4 @@
 def add(a, b):
-    """Return the sum of two numbers."""
-    return a + b
+    """Calculate and return the sum of two numbers."""
+    result = a + b
+    return result
